@@ -3,6 +3,10 @@
 <title>At Hand Tools Blog</title><link>https://athand.tools/blog/</link>
 <description>Practical guides for research and browser workflows.</description><language>en</language>
 <atom:link href="https://athand.tools/blog/rss.xml" rel="self" type="application/rss+xml" />
+    <item><title>How to export YouTube channel transcripts by topic with BYTE</title><link>https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/youtube-channel-transcripts-by-topic/</link>
+    <guid isPermaLink="true">https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/youtube-channel-transcripts-by-topic/</guid>
+    <description>Filter a public YouTube channel by title and period, then verify publication dates. A real BYTE export shows why the date preset is a shortlist, not a strict cutoff.</description>
+    <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate></item>
     <item><title>Export a YouTube transcript without timestamps using BYTE</title><link>https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/youtube-transcript-without-timestamps/</link>
     <guid isPermaLink="true">https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/youtube-transcript-without-timestamps/</guid>
     <description>Turn off timestamps before exporting available YouTube captions. Two real Markdown downloads show exactly what changes and what stays the same.</description>
