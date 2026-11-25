@@ -3,6 +3,10 @@
 <title>At Hand Tools Blog</title><link>https://athand.tools/blog/</link>
 <description>Practical guides for research and browser workflows.</description><language>en</language>
 <atom:link href="https://athand.tools/blog/rss.xml" rel="self" type="application/rss+xml" />
+    <item><title>Turn a YouTube playlist into a research folder with BYTE</title><link>https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/youtube-playlist-research-folder/</link>
+    <guid isPermaLink="true">https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/youtube-playlist-research-folder/</guid>
+    <description>Export a YouTube playlist as one Markdown transcript per video. Search the whole folder and jump from a useful match back to its source.</description>
+    <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate></item>
     <item><title>How to export YouTube channel transcripts by topic with BYTE</title><link>https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/youtube-channel-transcripts-by-topic/</link>
     <guid isPermaLink="true">https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/youtube-channel-transcripts-by-topic/</guid>
     <description>Filter a public YouTube channel by title and period, then verify publication dates. A real BYTE export shows why the date preset is a shortlist, not a strict cutoff.</description>
