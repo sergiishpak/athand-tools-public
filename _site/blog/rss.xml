@@ -3,9 +3,9 @@
 <title>At Hand Tools Blog</title><link>https://athand.tools/blog/</link>
 <description>Practical guides for research and browser workflows.</description><language>en</language>
 <atom:link href="https://athand.tools/blog/rss.xml" rel="self" type="application/rss+xml" />
-    <item><title>A YouTube transcript prompt for deciding what to try</title><link>https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/youtube-transcript-one-experiment/</link>
+    <item><title>When an AI agent needs a YouTube transcript to recommend what to try</title><link>https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/youtube-transcript-one-experiment/</link>
     <guid isPermaLink="true">https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/youtube-transcript-one-experiment/</guid>
-    <description>Instead of asking for a video summary, give AI one decision. A real BYTE export from MIT’s Missing Semester shows how to turn one suggestion into a small test.</description>
+    <description>Use BYTE when an AI agent has a YouTube link but needs a timestamped transcript. A real MIT lecture export shows how to turn one recommendation into a test.</description>
     <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate></item>
     <item><title>Turn a YouTube playlist into a research folder with BYTE</title><link>https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/youtube-playlist-research-folder/</link>
     <guid isPermaLink="true">https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/youtube-playlist-research-folder/</guid>
