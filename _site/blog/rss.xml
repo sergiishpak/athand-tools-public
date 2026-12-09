@@ -3,6 +3,10 @@
 <title>At Hand Tools Blog</title><link>https://athand.tools/blog/</link>
 <description>Practical guides for research and browser workflows.</description><language>en</language>
 <atom:link href="https://athand.tools/blog/rss.xml" rel="self" type="application/rss+xml" />
+    <item><title>How an AI agent can verify a YouTube answer with timestamps</title><link>https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/verify-youtube-answer-with-timestamps/</link>
+    <guid isPermaLink="true">https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/verify-youtube-answer-with-timestamps/</guid>
+    <description>Check an AI answer against a timestamped YouTube transcript. A real BYTE export shows how to verify the passage and catch an answer that says too much.</description>
+    <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate></item>
     <item><title>When an AI agent needs a YouTube transcript to recommend what to try</title><link>https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/youtube-transcript-one-experiment/</link>
     <guid isPermaLink="true">https://athand.tools/products/youtube-video-playlist-transcript-downloader/articles/youtube-transcript-one-experiment/</guid>
     <description>Use BYTE when an AI agent has a YouTube link but needs a timestamped transcript. A real MIT lecture export shows how to turn one recommendation into a test.</description>
